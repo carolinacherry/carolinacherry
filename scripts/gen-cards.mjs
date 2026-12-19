@@ -357,7 +357,7 @@ const STACK = [
   { label: "AGENTS & CLI", items: [["Claude Code", "anthropic"], ["Copilot CLI", "githubcopilot"], ["Gemini CLI", "googlegemini"], ["Cursor", "cursor"], ["MCP", null], ["Grok Bot", "grok"]] },
   { label: "MODELS & APIs", items: [["Anthropic", "anthropic"], ["OpenAI", "openai"], ["Gemini", "googlegemini"], ["MLX", null], ["Ollama", "ollama"], ["Grok", "grok"]] },
   { label: "LANGUAGES & BACKEND", items: [["Python", "python"], ["TypeScript", "typescript"], ["Swift", "swift"], ["FastAPI", "fastapi"]] },
-  { label: "DATA & DEPLOY", items: [["PostgreSQL", "postgresql"], ["Supabase", "supabase"], ["Netlify", "netlify"], ["Vercel", "vercel"]] },
+  { label: "DATA & DEPLOY", items: [["PostgreSQL", "postgresql"], ["Supabase", "supabase"], ["Netlify", "netlify"], ["Vercel", "vercel"], ["Cloudflare", "cloudflare"], ["Resend", "resend"]] },
   { label: "DEV & OPS", items: [["VS Code", null], ["Docker", "docker"], ["Playwright", null], ["Sentry", "sentry"], ["GitHub", "github"]] }
 ];
 
