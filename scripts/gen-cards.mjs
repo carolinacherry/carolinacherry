@@ -19,6 +19,7 @@ const C = {
 
 // Grey monochrome line icons (Lucide, MIT) for Open Source cards.
 const ICON = {
+  mail: '<rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>',
   shuffle: '<path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/>',
   users: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
   smartphone: '<rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/>',
@@ -106,6 +107,8 @@ const projects = [
   { file: "jfu", ic: ICON.flame, title: "Just Fucking Use", accent: "#484f58",
     desc: "A collection of no-nonsense landing pages for developers who need to stop overthinking their tools.", chips: ["8 sites"] },
   // open source
+  { file: "batavia", ic: ICON.mail, title: "Batavia", accent: "#484f58",
+    desc: "Self-hosted mail, calendar, and a workspace for you and your AI agents. Agents connect over MCP.", chips: ["Self-hosted", "MCP"] },
   { file: "compare", ic: ICON.shuffle, title: "Multi-Model Code Review", accent: "#484f58",
     desc: "MCP server that fans code review out to multiple LLMs in parallel, diffs their findings, and runs debate rounds.", chips: ["MCP", "Code Review"] },
   { file: "talent", ic: ICON.users, title: "GitHub as a Talent Database", accent: "#484f58",
